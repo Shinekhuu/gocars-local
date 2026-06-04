@@ -63,9 +63,9 @@ local/
 Create environment files from the provided templates.
 
 ```bash
-cp local/env/.api.example.env local/env/.api.env
-cp local/env/.auth.example.env local/env/.auth.env
-cp local/env/.infra.example.env local/env/.infra.env
+cp local/env/.api.example.env local/dev/.api.env
+cp local/env/.auth.example.env local/dev/.auth.env
+cp local/env/.infra.example.env local/dev/.infra.env
 ```
 
 Update the environment variables according to your local setup.
