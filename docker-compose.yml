@@ -14,9 +14,9 @@ services:
 
   # ── Applications ────────────────────────────────────────────────────────────
 
-  gocars-auth:
+  auth-service:
     build:
-      context: ../gocars-auth
+      context: ../auth-service
       dockerfile: Dockerfile
     ports:
       - "9001:9001"
